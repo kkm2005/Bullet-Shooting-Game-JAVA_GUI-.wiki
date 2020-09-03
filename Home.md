@@ -1,4 +1,4 @@
-이 프로젝트 이름은 Bullet-Shooting-Game으로서 JAVA의 SWING을 이용하여 만든 GUI슈팅게임이다. 
+이 프로젝트 이름은 ### Bullet-Shooting-Game으로서 JAVA의 SWING을 이용하여 만든 GUI슈팅게임이다. 
 
 이 프로젝트는 게임 개발이 아닌 설계에 목적이 있다.
 
